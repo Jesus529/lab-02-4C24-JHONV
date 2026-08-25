@@ -4,15 +4,15 @@ public class StudentModel {
     private int edad;
 
     public StudentModel(String nombre, int edad) {
-    this.nombre = nombre;
-    this.edad = edad;
-}
+        this.nombre = nombre;
+        this.edad = edad;
+    }
 
-public String getNombre() {
-    return nombre;
-}
+    public String getNombre() {
+        return nombre;
+    }
 
-public int getEdad() {
-    return edad;
-}
+    public int getEdad() {
+        return edad;
+    }
 }
